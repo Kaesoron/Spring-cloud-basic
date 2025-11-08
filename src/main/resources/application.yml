@@ -1,0 +1,14 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          test-client:
+            client-id: test
+            client-secret: test
+            authorization-grant-type: client_credentials
+            scope: read
+            provider: test-provider   # <-- ОБЯЗАТЕЛЬНО
+        provider:
+          test-provider:
+            token-uri: http://localhost:8080/oauth/token
